@@ -1,0 +1,11 @@
+[project]
+name = "cohort4"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "firecrawl-py>=4.3.6",
+    "langfuse>=3.5.0",
+    "pydantic-ai-slim[logfire,openai]>=1.0.10",
+]
